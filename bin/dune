@@ -1,0 +1,11 @@
+(executables
+ (names main simulate replay wire_server web_demo)
+ (public_names
+  order_book
+  order_book_simulate
+  order_book_replay
+  order_book_wire
+  order_book_web)
+ (libraries order_book core core_unix.time_float_unix threads.posix)
+ (preprocess
+  (pps ppx_jane)))

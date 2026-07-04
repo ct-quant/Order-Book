@@ -1,0 +1,21 @@
+(tests
+ (names
+  test_basic
+  test_matching
+  test_properties
+  test_metrics
+  test_lobster
+  test_persistence
+  test_wire)
+ (libraries
+  order_book
+  core
+  core_unix.sys_unix
+  core_unix.filename_unix
+  threads.posix
+  alcotest
+  qcheck-core)
+ (deps
+  (source_tree fixtures))
+ (preprocess
+  (pps ppx_jane)))

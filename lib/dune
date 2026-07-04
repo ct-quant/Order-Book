@@ -1,0 +1,6 @@
+(library
+ (name order_book_lib)
+ (public_name order_book)
+ (libraries core core_unix.sys_unix bin_prot tiny_httpd)
+ (preprocess
+  (pps ppx_jane)))

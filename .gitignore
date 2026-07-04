@@ -1,0 +1,12 @@
+_build/
+_opam/
+*.install
+*.merlin
+.merlin
+_coverage/
+bisect*.coverage
+*~
+.DS_Store
+*.swp
+*.swo
+*:Zone.Identifier
